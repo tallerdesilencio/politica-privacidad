@@ -47,6 +47,8 @@ Pausa · 間 ofrece una compra voluntaria opcional denominada "Invitar a un caf�
 
 Las transacciones son procesadas íntegramente por Google Play Store. El desarrollador no tiene acceso a los datos de pago del usuario. Para más información sobre el tratamiento de datos de pago, consulte la Política de Privacidad de Google.
 
+Para gestionar esta compra voluntaria, la App utiliza RevenueCat, un servicio de terceros especializado en la gestión de compras dentro de la aplicación. RevenueCat puede procesar identificadores anónimos de compra y recibos de transacción con el único fin de verificar el estado de la compra; no recibe ni procesa el contador de sesiones ni las palabras que el usuario escribe. Para más información, consulte la Política de Privacidad de RevenueCat: https://www.revenuecat.com/privacy/
+
 ### 5. Servicios de Terceros
 
 La App utiliza **Google Play Services**, que forma parte del sistema operativo Android. Google puede recopilar ciertos datos técnicos según sus propias políticas. Para más información, consulte la Política de Privacidad de Google: https://policies.google.com/privacy
@@ -116,6 +118,8 @@ The data stored locally on the device includes: a session counter, used exclusiv
 Pausa · 間 offers an optional voluntary purchase called "Buy me a coffee" for €2.99 (or the equivalent local currency). This purchase is a voluntary donation to support the development of the App and does not unlock any additional functionality.
 
 Transactions are processed entirely by Google Play Store. The developer does not have access to the user's payment data. For more information on payment data processing, please refer to Google's Privacy Policy.
+
+To manage this voluntary purchase, the App uses RevenueCat, a third-party service specialized in managing in-app purchases. RevenueCat may process anonymous purchase identifiers and transaction receipts solely to verify purchase status; it does not receive or process the session counter or the words the user writes. For more information, please refer to RevenueCat's Privacy Policy: https://www.revenuecat.com/privacy/
 
 ### 5. Third-Party Services
 
@@ -187,6 +191,8 @@ Pausa · 間 propose un achat volontaire optionnel appelé « Offrir un café »
 
 Les transactions sont traitées entièrement par Google Play Store. Le développeur n'a pas accès aux données de paiement de l'utilisateur. Pour plus d'informations sur le traitement des données de paiement, veuillez consulter la Politique de Confidentialité de Google.
 
+Pour gérer cet achat volontaire, l'Application utilise RevenueCat, un service tiers spécialisé dans la gestion des achats intégrés. RevenueCat peut traiter des identifiants d'achat anonymes et des reçus de transaction dans le seul but de vérifier l'état de l'achat ; il ne reçoit ni ne traite le compteur de sessions ni les mots que l'utilisateur écrit. Pour plus d'informations, veuillez consulter la Politique de Confidentialité de RevenueCat : https://www.revenuecat.com/privacy/
+
 ### 5. Services Tiers
 
 L'Application utilise **Google Play Services**, qui fait partie du système d'exploitation Android. Google peut collecter certaines données techniques selon ses propres politiques. Pour plus d'informations, veuillez consulter la Politique de Confidentialité de Google : https://policies.google.com/privacy
@@ -256,6 +262,8 @@ Die lokal auf dem Gerät gespeicherten Daten umfassen: einen Sitzungszähler, de
 Pausa · 間 bietet einen optionalen freiwilligen Kauf namens „Einen Kaffee spendieren" für 2,99 € (oder die entsprechende Landeswährung) an. Dieser Kauf ist eine freiwillige Spende zur Unterstützung der App-Entwicklung und schaltet keine zusätzlichen Funktionen frei.
 
 Transaktionen werden vollständig über den Google Play Store abgewickelt. Der Entwickler hat keinen Zugriff auf die Zahlungsdaten des Nutzers. Weitere Informationen zur Verarbeitung von Zahlungsdaten finden Sie in der Datenschutzrichtlinie von Google.
+
+Zur Verwaltung dieses freiwilligen Kaufs verwendet die App RevenueCat, einen Drittanbieterdienst, der auf die Verwaltung von In-App-Käufen spezialisiert ist. RevenueCat kann anonyme Kaufkennungen und Transaktionsbelege ausschließlich zur Überprüfung des Kaufstatus verarbeiten; der Sitzungszähler und die vom Nutzer geschriebenen Wörter werden weder empfangen noch verarbeitet. Weitere Informationen finden Sie in der Datenschutzrichtlinie von RevenueCat: https://www.revenuecat.com/privacy/
 
 ### 5. Drittanbieterdienste
 
@@ -327,6 +335,8 @@ Pausa · 間 oferece uma compra voluntária opcional chamada "Convidar para um c
 
 As transações são processadas inteiramente pelo Google Play Store. O desenvolvedor não tem acesso aos dados de pagamento do usuário. Para mais informações sobre o tratamento de dados de pagamento, consulte a Política de Privacidade do Google.
 
+Para gerenciar esta compra voluntária, o App utiliza o RevenueCat, um serviço de terceiros especializado na gestão de compras dentro do aplicativo. O RevenueCat pode processar identificadores anônimos de compra e recibos de transação com o único objetivo de verificar o status da compra; não recebe nem processa o contador de sessões nem as palavras que o usuário escreve. Para mais informações, consulte a Política de Privacidade do RevenueCat: https://www.revenuecat.com/privacy/
+
 ### 5. Serviços de Terceiros
 
 O App utiliza o **Google Play Services**, que faz parte do sistema operacional Android. O Google pode coletar determinados dados técnicos de acordo com suas próprias políticas. Para mais informações, consulte a Política de Privacidade do Google: https://policies.google.com/privacy
@@ -396,6 +406,8 @@ Pausa · 間 は、完全なプライバシー保護の原則のもとに設計�
 Pausa · 間 では、「コーヒーをおごる」という任意の購入オプションを 2.99ユーロ（または相当する現地通貨）で提供しています。この購入はアプリの開発を支援するための任意の寄付であり、追加機能のロック解除はありません。
 
 取引はすべて Google Play Store によって処理されます。開発者はユーザーの支払いデータにアクセスすることはありません。支払いデータの取り扱いについては、Google のプライバシーポリシーをご参照ください。
+
+この任意の購入を管理するため、本アプリはアプリ内購入の管理に特化したサードパーティサービスである RevenueCat を使用しています。RevenueCat は、購入状況を確認する目的のみで、匿名の購入識別子および取引レシートを処理する場合があります。セッションカウンターやユーザーが入力する言葉を受け取ったり処理したりすることはありません。詳細については、RevenueCat のプライバシーポリシーをご参照ください：https://www.revenuecat.com/privacy/
 
 ### 5. 第三者サービス
 
@@ -467,6 +479,8 @@ Pausa · 間 提供一項名為「請喝咖啡」的選用自願購買，金額�
 
 交易完全由 Google Play Store 處理。開發者無法存取使用者的付款資料。有關付款資料處理的更多資訊，請參閱 Google 的隱私權政策。
 
+為管理此自願性購買，本應用程式使用 RevenueCat，這是一項專門管理應用程式內購買的第三方服務。RevenueCat 僅為驗證購買狀態之目的處理匿名購買識別碼與交易收據；不會接收或處理工作階段計數器或使用者輸入的詞語。更多資訊請參閱 RevenueCat 隱私權政策：https://www.revenuecat.com/privacy/
+
 ### 5. 第三方服務
 
 本應用程式使用 **Google Play Services**，這是 Android 作業系統的一部分。Google 可能會根據其自身政策收集某些技術資料。更多資訊請參閱 Google 隱私權政策：https://policies.google.com/privacy
@@ -536,6 +550,8 @@ Pausa · 間는 완전한 개인정보 보호 원칙에 따라 설계되었습�
 Pausa · 間는 "커피 한 잔 대접하기"라는 선택적 자발적 구매를 2.99유로(또는 동등한 현지 통화)로 제공해요. 이 구매는 앱 개발을 지원하기 위한 자발적 기부이며 추가 기능을 잠금 해제하지 않아요.
 
 거래는 전적으로 Google Play Store를 통해 처리돼요. 개발자는 사용자의 결제 데이터에 접근할 수 없어요. 결제 데이터 처리에 관한 자세한 내용은 Google의 개인정보 처리방침을 참조하세요.
+
+이 자발적 구매를 관리하기 위해 앱은 앱 내 구매 관리를 전문으로 하는 제3자 서비스인 RevenueCat을 사용해요. RevenueCat은 구매 상태를 확인하기 위한 목적으로만 익명 구매 식별자와 거래 영수증을 처리할 수 있어요. 세션 카운터나 사용자가 작성하는 단어는 받거나 처리하지 않아요. 자세한 내용은 RevenueCat 개인정보 처리방침을 참조하세요: https://www.revenuecat.com/privacy/
 
 ### 5. 제3자 서비스
 
@@ -615,6 +631,8 @@ Los datos almacenados localmente son: un contador de sesiones, usado exclusivame
 Pausa · 間 ofrece una compra voluntaria opcional denominada "Invitar a un café" por un importe de 2,99 € (o la divisa local equivalente según la región del usuario). Esta compra constituye una donación voluntaria para apoyar el desarrollo de la App y no desbloquea ninguna funcionalidad adicional ni otorga ningún beneficio especial.
 
 Todas las transacciones son gestionadas íntegramente por Apple a través del sistema de compras de la App Store. El desarrollador no tiene acceso a los datos de pago, tarjetas de crédito ni información financiera del usuario. Para más información, consulte la Política de Privacidad de Apple: https://www.apple.com/legal/privacy/
+
+Para gestionar esta compra voluntaria, la App utiliza RevenueCat, un servicio de terceros especializado en la gestión de compras dentro de la aplicación. RevenueCat puede procesar identificadores anónimos de compra y recibos de transacción con el único fin de verificar el estado de la compra; no recibe ni procesa el contador de sesiones ni las palabras que el usuario escribe. Para más información, consulte la Política de Privacidad de RevenueCat: https://www.revenuecat.com/privacy/
 
 ### 5. Servicios de Terceros y SDKs
 
@@ -706,6 +724,8 @@ Pausa · 間 offers an optional voluntary purchase called "Buy me a coffee" for 
 
 All transactions are managed entirely by Apple through the App Store purchase system. The developer does not have access to the user's payment data, credit cards, or financial information. For more information, please refer to Apple's Privacy Policy: https://www.apple.com/legal/privacy/
 
+To manage this voluntary purchase, the App uses RevenueCat, a third-party service specialized in managing in-app purchases. RevenueCat may process anonymous purchase identifiers and transaction receipts solely to verify purchase status; it does not receive or process the session counter or the words the user writes. For more information, please refer to RevenueCat's Privacy Policy: https://www.revenuecat.com/privacy/
+
 ### 5. Third-Party Services and SDKs
 
 The App uses Apple's native frameworks (SwiftUI/Flutter), which are part of the iOS ecosystem. Apple may collect certain technical data according to its own policies, such as system diagnostic data.
@@ -795,6 +815,8 @@ Les données stockées localement comprennent : un compteur de sessions, utilis�
 Pausa · 間 propose un achat volontaire optionnel appelé « Offrir un café » pour un montant de 2,99 € (ou la devise locale équivalente selon la région de l'utilisateur). Cet achat constitue un don volontaire pour soutenir le développement de l'Application et ne débloque aucune fonctionnalité supplémentaire ni n'accorde aucun avantage particulier.
 
 Toutes les transactions sont gérées entièrement par Apple via le système d'achat de l'App Store. Le développeur n'a pas accès aux données de paiement, aux cartes de crédit ni aux informations financières de l'utilisateur. Pour plus d'informations, veuillez consulter la Politique de Confidentialité d'Apple : https://www.apple.com/legal/privacy/
+
+Pour gérer cet achat volontaire, l'Application utilise RevenueCat, un service tiers spécialisé dans la gestion des achats intégrés. RevenueCat peut traiter des identifiants d'achat anonymes et des reçus de transaction dans le seul but de vérifier l'état de l'achat ; il ne reçoit ni ne traite le compteur de sessions ni les mots que l'utilisateur écrit. Pour plus d'informations, veuillez consulter la Politique de Confidentialité de RevenueCat : https://www.revenuecat.com/privacy/
 
 ### 5. Services Tiers et SDKs
 
@@ -886,6 +908,8 @@ Pausa · 間 bietet einen optionalen freiwilligen Kauf namens „Einen Kaffee sp
 
 Alle Transaktionen werden vollständig von Apple über das App Store-Kaufsystem abgewickelt. Der Entwickler hat keinen Zugriff auf Zahlungsdaten, Kreditkarten oder finanzielle Informationen des Nutzers. Weitere Informationen finden Sie in der Datenschutzrichtlinie von Apple: https://www.apple.com/legal/privacy/
 
+Zur Verwaltung dieses freiwilligen Kaufs verwendet die App RevenueCat, einen Drittanbieterdienst, der auf die Verwaltung von In-App-Käufen spezialisiert ist. RevenueCat kann anonyme Kaufkennungen und Transaktionsbelege ausschließlich zur Überprüfung des Kaufstatus verarbeiten; der Sitzungszähler und die vom Nutzer geschriebenen Wörter werden weder empfangen noch verarbeitet. Weitere Informationen finden Sie in der Datenschutzrichtlinie von RevenueCat: https://www.revenuecat.com/privacy/
+
 ### 5. Drittanbieterdienste und SDKs
 
 Die App verwendet native Apple-Frameworks (SwiftUI/Flutter), die Teil des iOS-Ökosystems sind.
@@ -976,6 +1000,8 @@ Pausa · 間 oferece uma compra voluntária opcional chamada "Convidar para um c
 
 Todas as transações são gerenciadas inteiramente pela Apple por meio do sistema de compras da App Store. O desenvolvedor não tem acesso aos dados de pagamento do usuário. Para mais informações, consulte a Política de Privacidade da Apple: https://www.apple.com/legal/privacy/
 
+Para gerenciar esta compra voluntária, o App utiliza o RevenueCat, um serviço de terceiros especializado na gestão de compras dentro do aplicativo. O RevenueCat pode processar identificadores anônimos de compra e recibos de transação com o único objetivo de verificar o status da compra; não recebe nem processa o contador de sessões nem as palavras que o usuário escreve. Para mais informações, consulte a Política de Privacidade do RevenueCat: https://www.revenuecat.com/privacy/
+
 ### 5. Serviços de Terceiros e SDKs
 
 O App usa os frameworks nativos da Apple (SwiftUI/Flutter), que fazem parte do ecossistema iOS.
@@ -1060,6 +1086,8 @@ Pausa · 間（以下「本アプリ」）の開発者 Ali Abdellah Si Boukrin �
 
 「コーヒーをおごる」という任意の購入オプションを 2.99ユーロで提供しています。すべての取引はAppleのApp Store購入システムを通じて処理されます。開発者はユーザーの支払いデータにアクセスできません。詳細はAppleのプライバシーポリシーをご参照ください：https://www.apple.com/legal/privacy/
 
+この任意の購入を管理するため、本アプリはアプリ内購入の管理に特化したサードパーティサービスである RevenueCat を使用しています。RevenueCat は、購入状況を確認する目的のみで、匿名の購入識別子および取引レシートを処理する場合があります。セッションカウンターやユーザーが入力する言葉を受け取ったり処理したりすることはありません。詳細については、RevenueCat のプライバシーポリシーをご参照ください：https://www.revenuecat.com/privacy/
+
 ### 5. 第三者サービスおよびSDK
 
 本アプリはAppleのネイティブフレームワークを使用しています。分析、広告、ソーシャルメディア、トラッキングの第三者サービスは**一切統合していません**。
@@ -1130,6 +1158,8 @@ tallerdesilencio@gmail.com
 
 提供「請喝咖啡」選用自願購買，金額為 2.99 歐元。所有交易完全由 Apple 透過 App Store 購買系統處理。開發者無法存取使用者的付款資料。詳情請參閱 Apple 隱私權政策：https://www.apple.com/legal/privacy/
 
+為管理此自願性購買，本應用程式使用 RevenueCat，這是一項專門管理應用程式內購買的第三方服務。RevenueCat 僅為驗證購買狀態之目的處理匿名購買識別碼與交易收據；不會接收或處理工作階段計數器或使用者輸入的詞語。更多資訊請參閱 RevenueCat 隱私權政策：https://www.revenuecat.com/privacy/
+
 ### 5. 第三方服務及 SDK
 
 本應用程式**不整合**任何分析、廣告、社群媒體或追蹤第三方服務。
@@ -1199,6 +1229,8 @@ Pausa · 間 개발자 Ali Abdellah Si Boukrin은 Apple App Store 심사 지침,
 ### 4. 앱 내 구매
 
 "커피 한 잔 대접하기" 선택적 자발적 구매를 2.99유로로 제공해요. 모든 거래는 Apple의 App Store 구매 시스템을 통해 처리돼요. 개발자는 사용자의 결제 데이터에 접근할 수 없어요. 자세한 내용은 Apple 개인정보 처리방침을 참조하세요: https://www.apple.com/legal/privacy/
+
+이 자발적 구매를 관리하기 위해 앱은 앱 내 구매 관리를 전문으로 하는 제3자 서비스인 RevenueCat을 사용해요. RevenueCat은 구매 상태를 확인하기 위한 목적으로만 익명 구매 식별자와 거래 영수증을 처리할 수 있어요. 세션 카운터나 사용자가 작성하는 단어는 받거나 처리하지 않아요. 자세한 내용은 RevenueCat 개인정보 처리방침을 참조하세요: https://www.revenuecat.com/privacy/
 
 ### 5. 제3자 서비스 및 SDK
 
