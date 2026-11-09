@@ -1,174 +1,545 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Política de Privacidad — Akhara 化</title>
 <style>
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 40px 24px 80px;
-    line-height: 1.6;
-    color: #1a1a1a;
-    background: #fdfdfb;
-  }
-  h1 { font-size: 1.6em; border-bottom: 2px solid #B89A5D; padding-bottom: 12px; }
-  h2 { font-size: 1.3em; margin-top: 2.5em; color: #7a6633; }
-  h3 { font-size: 1.05em; margin-top: 1.8em; }
-  hr { border: none; border-top: 1px solid #ddd; margin: 3em 0; }
-  a { color: #7a6633; }
-  strong { color: #333; }
-  code { background: #f0f0ee; padding: 2px 6px; border-radius: 3px; }
+  :root { --bg:#0F1115; --text:#EAE7E1; --muted:#9a968f; --gold:#B89A5D; --line:#2a2d33; }
+  body { background:var(--bg); color:var(--text); font-family: Georgia, "Times New Roman", serif; line-height:1.65; margin:0; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  h1 { color:var(--gold); font-weight:normal; letter-spacing:.04em; font-size:1.7em; margin:0 0 .3em; }
+  h2 { color:var(--gold); font-weight:normal; font-size:1.35em; margin:2.6em 0 .2em; padding-top:1.6em; border-top:1px solid var(--line); }
+  h3 { font-weight:normal; font-size:1.08em; margin:1.8em 0 .4em; color:var(--text); }
+  p, li { font-size:1em; }
+  .meta { color:var(--muted); font-size:.92em; }
+  nav { margin:1.2em 0 0; font-size:.95em; }
+  nav a { color:var(--gold); text-decoration:none; margin-right:1em; white-space:nowrap; }
+  a { color:var(--gold); }
+  ul { padding-left:1.3em; }
 </style>
 </head>
 <body>
-<h1>POLÍTICA DE PRIVACIDAD — AKHARA · 化</h1>
-<h2>Para Google Play Store y App Store de Apple</h2>
-<hr />
-<h1>🇪🇸 ESPAÑOL</h1>
+<main>
+
+<h1>Akhara · 化 — Política de Privacidad</h1>
+<p class="meta">Google Play · App Store</p>
+<nav>
+  <a href="#es">Español</a><a href="#en">English</a><a href="#pt">Português</a><a href="#fr">Français</a><a href="#de">Deutsch</a><a href="#ja">日本語</a><a href="#zh">繁體中文</a><a href="#ko">한국어</a>
+</nav>
+
+<!-- ============ ESPAÑOL ============ -->
+<section id="es" lang="es">
 <h2>Política de Privacidad de Akhara · 化</h2>
-<p><strong>Última actualización:</strong> Julio de 2026
-<strong>Desarrollador:</strong> Ali Abdellah Si Boukrin
-<strong>Contacto:</strong> tallerdesilencio@gmail.com</p>
+<p class="meta">Última actualización: octubre de 2026 · Desarrollador: Ali Abdellah Si Boukrin · Contacto: tallerdesilencio@gmail.com<br>Esta política se aplica a Akhara · 化 en Google Play y en la App Store de Apple.</p>
+
 <h3>1. Introducción</h3>
-<p>Ali Abdellah Si Boukrin, desarrollador de la aplicación Akhara · 化 (en adelante, "la App"), se compromete a proteger la privacidad de sus usuarios. Esta Política de Privacidad explica qué información recopila la App, cómo se utiliza y qué derechos tienen los usuarios sobre sus datos.</p>
-<h3>2. Datos Recopilados</h3>
-<p>Akhara · 化 está diseñada bajo el principio de privacidad absoluta. <strong>La App no recopila, almacena ni transmite ningún dato personal a servidores externos.</strong></p>
-<p>Todos los datos generados durante el uso de la App (las reflexiones escritas por el usuario cada noche, el progreso del ciclo diario, el idioma elegido y las preferencias de notificación) se almacenan exclusivamente en el dispositivo del usuario mediante el sistema de almacenamiento local del propio teléfono. Estos datos nunca abandonan el dispositivo, salvo que el propio usuario decida exportarlos o compartirlos de forma explícita (por ejemplo, generando un archivo PDF de sus reflexiones para guardarlo o enviarlo él mismo).</p>
-<p>La App <strong>no recopila</strong>:</p>
+<p>Ali Abdellah Si Boukrin, desarrollador de Akhara · 化 (en adelante, «la App»), se compromete a proteger la privacidad de sus usuarios. Esta política explica qué datos maneja la App, dónde se guardan y qué derechos tienes sobre ellos.</p>
+
+<h3>2. Lo que se guarda en tu dispositivo</h3>
+<p>Todo lo que escribes en la App (tus reflexiones y los borradores sin guardar), tu progreso en los ciclos, el idioma elegido, las horas de las notificaciones y una copia del estado de tu compra se guardan únicamente en tu dispositivo. Estos datos nunca se envían a ningún servidor, no se sincronizan con la nube y el desarrollador no tiene acceso a ellos.</p>
+
+<h3>3. Datos de compra</h3>
+<p>Es la única información que sale de tu dispositivo. Para validar y restaurar la compra de la obra, la App utiliza RevenueCat, un servicio de terceros que actúa como encargado del tratamiento. RevenueCat recibe:</p>
 <ul>
-<li>Nombre, correo electrónico ni ningún dato identificativo</li>
-<li>Ubicación geográfica</li>
-<li>Datos de salud o bienestar</li>
-<li>Historial de uso o analíticas de comportamiento</li>
-<li>Información del dispositivo</li>
-<li>Cookies ni identificadores de seguimiento</li>
+<li>un identificador anónimo y aleatorio generado por la App, que no está vinculado a tu identidad;</li>
+<li>el historial de compras y los recibos de la transacción emitidos por Google Play o la App Store;</li>
+<li>datos técnicos básicos de la compra, como la plataforma, la versión de la App y el país de la tienda.</li>
 </ul>
-<h3>3. Uso de la Información</h3>
-<p>Dado que la App no recopila datos personales, no existe ningún uso de información personal por parte del desarrollador.</p>
-<p>Los datos que se almacenan localmente en el dispositivo son: las reflexiones que el usuario escribe voluntariamente cada noche, el estado de avance de su ciclo de práctica diaria, el idioma de la interfaz elegido y las horas de notificación configuradas. Todos estos datos permanecen únicamente en el dispositivo, sin sincronización ni copia de seguridad en la nube, y nunca son accesibles por el desarrollador.</p>
-<h3>4. Notificaciones</h3>
-<p>Akhara · 化 puede enviar hasta dos notificaciones diarias, únicamente si el usuario las activa voluntariamente y elige sus horarios preferidos. Estas notificaciones se programan y procesan <strong>de forma local en el propio dispositivo</strong>, sin pasar por ningún servidor externo ni servicio de notificaciones push remotas. El usuario puede desactivarlas en cualquier momento desde los ajustes de la App.</p>
+<p>RevenueCat nunca recibe tus reflexiones ni ningún dato que te identifique, como tu nombre o tu correo. Más información: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
+<h3>4. Lo que la App no recopila</h3>
+<ul>
+<li>Nombre, correo electrónico ni datos de contacto</li>
+<li>Ubicación</li>
+<li>Datos de salud o de estado de ánimo</li>
+<li>Analíticas de uso o de comportamiento</li>
+<li>Identificadores publicitarios</li>
+<li>Cookies ni herramientas de rastreo</li>
+</ul>
+<p>La App no vende datos, no los comparte con fines publicitarios y no te rastrea en otras apps ni sitios web.</p>
+
 <h3>5. Compras dentro de la App</h3>
-<p>Akhara · 化 ofrece compras únicas opcionales que desbloquean ciclos adicionales de contenido (Ciclos II a V) o el conjunto completo de la obra. Estas compras son pagos únicos, sin renovación ni suscripción, y desbloquean permanentemente el contenido correspondiente en el dispositivo donde se realizó la compra (sujeto a los mecanismos de restauración de compras de cada plataforma).</p>
-<p>Las transacciones son procesadas por Google Play Store o Apple App Store, según la plataforma. El desarrollador no tiene acceso a los datos de pago del usuario. Para gestionar y validar estas compras, la App utiliza <strong>RevenueCat</strong>, un servicio de terceros especializado en la gestión de compras dentro de la aplicación. RevenueCat puede procesar identificadores anónimos de compra y recibos de transacción con el único fin de verificar y sincronizar el estado de las compras del usuario; no recibe ni procesa el contenido de las reflexiones del usuario ni ningún otro dato personal. Para más información, consulte la Política de Privacidad de RevenueCat: https://www.revenuecat.com/privacy/</p>
-<h3>6. Servicios de Terceros</h3>
-<p>La App utiliza <strong>Google Play Services</strong> (en Android) y los servicios propios de Apple (en iOS), que forman parte del sistema operativo correspondiente. Estos pueden recopilar ciertos datos técnicos según sus propias políticas.</p>
-<p>La App también utiliza <strong>RevenueCat</strong> para la gestión de compras, tal como se describe en la sección 5.</p>
-<p>La App <strong>no integra</strong> ningún servicio de analíticas, publicidad ni redes sociales de terceros.</p>
-<h3>7. Derechos del Usuario</h3>
-<p>De conformidad con el Reglamento General de Protección de Datos (RGPD) de la Unión Europea y demás normativas aplicables, los usuarios tienen derecho a:</p>
+<p>Los primeros trece días de la tradición elegida son gratuitos. Después, una compra única y opcional desbloquea la obra completa, sin suscripción ni renovación. Las transacciones las procesan Google Play o Apple; el desarrollador no tiene acceso a tus datos de pago. La compra puede restaurarse en otros dispositivos con la misma cuenta de Google Play o de Apple.</p>
+
+<h3>6. Notificaciones</h3>
+<p>La App puede enviar hasta dos notificaciones diarias, solo si las activas y a las horas que elijas. Se programan en tu propio dispositivo, sin pasar por ningún servidor. Puedes desactivarlas en cualquier momento desde los Ajustes de la App.</p>
+
+<h3>7. Servicios de terceros</h3>
+<p>La App funciona sobre los servicios del sistema de Google (Android) o de Apple (iOS), que pueden recoger ciertos datos técnicos según sus propias políticas. Aparte de RevenueCat, la App no integra servicios de analíticas, publicidad, redes sociales ni rastreo.</p>
+
+<h3>8. Conservación</h3>
+<p>Los datos de tu dispositivo permanecen en él hasta que los borras o desinstalas la App. Los datos de compra se conservan mientras sean necesarios para verificar y restaurar tu compra, o hasta que solicites su eliminación.</p>
+
+<h3>9. Tus derechos</h3>
+<p>De acuerdo con el RGPD, la LGPD, la CCPA y demás normativa aplicable, puedes:</p>
 <ul>
-<li><strong>Acceso:</strong> Conocer qué datos se almacenan sobre ellos. En el caso de Akhara · 化, ningún dato personal es accesible por el desarrollador.</li>
-<li><strong>Supresión:</strong> Eliminar todos los datos de la App desinstalándola del dispositivo. La desinstalación elimina completamente todos los datos locales, incluidas las reflexiones guardadas.</li>
-<li><strong>Portabilidad:</strong> El usuario puede exportar sus propias reflexiones en formato PDF desde dentro de la App, en cualquier momento.</li>
-<li><strong>Oposición:</strong> El usuario puede dejar de usar la App o desactivar las notificaciones en cualquier momento.</li>
+<li>Borrar los datos de tu dispositivo en cualquier momento desde Ajustes → «Borrar mis datos», o desinstalando la App.</li>
+<li>Solicitar el acceso a tus datos de compra o su eliminación escribiendo a tallerdesilencio@gmail.com.</li>
+<li>Presentar una reclamación ante la autoridad de protección de datos de tu país.</li>
 </ul>
-<p>Para cualquier consulta relacionada con la privacidad, puede contactar con el desarrollador en: <strong>tallerdesilencio@gmail.com</strong></p>
-<h3>8. Privacidad de Menores</h3>
-<p>La App no está dirigida a menores de 13 años. No recopilamos conscientemente información de menores. Si tiene conocimiento de que un menor ha utilizado la App, puede contactarnos en la dirección indicada.</p>
-<h3>9. Cambios en esta Política</h3>
-<p>El desarrollador se reserva el derecho de actualizar esta Política de Privacidad. Cualquier cambio será comunicado mediante la actualización de la fecha indicada al inicio del documento. Se recomienda revisar esta política periódicamente.</p>
-<h3>10. Contacto</h3>
-<p><strong>Ali Abdellah Si Boukrin</strong>
-tallerdesilencio@gmail.com</p>
-<hr />
-<h1>🇬🇧 ENGLISH</h1>
+
+<h3>10. Menores</h3>
+<p>La App no está dirigida a menores de 13 años y no recopila conscientemente datos de menores.</p>
+
+<h3>11. Seguridad y transferencias internacionales</h3>
+<p>Los datos de tu dispositivo están protegidos por los mecanismos de seguridad del sistema operativo. Las comunicaciones con RevenueCat viajan cifradas. RevenueCat puede tratar los datos de compra fuera de tu país, incluido Estados Unidos, con las garantías que exige la normativa de protección de datos.</p>
+
+<h3>12. Cambios en esta política</h3>
+<p>Cualquier cambio se publicará en esta página con una nueva fecha de actualización.</p>
+
+<h3>13. Contacto</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+<!-- ============ ENGLISH ============ -->
+<section id="en" lang="en">
 <h2>Privacy Policy for Akhara · 化</h2>
-<p><strong>Last updated:</strong> July 2026
-<strong>Developer:</strong> Ali Abdellah Si Boukrin
-<strong>Contact:</strong> tallerdesilencio@gmail.com</p>
+<p class="meta">Last updated: October 2026 · Developer: Ali Abdellah Si Boukrin · Contact: tallerdesilencio@gmail.com<br>This policy applies to Akhara · 化 on Google Play and the Apple App Store.</p>
+
 <h3>1. Introduction</h3>
-<p>Ali Abdellah Si Boukrin, developer of the Akhara · 化 application (hereinafter, "the App"), is committed to protecting the privacy of its users. This Privacy Policy explains what information the App collects, how it is used, and what rights users have over their data.</p>
-<h3>2. Data Collected</h3>
-<p>Akhara · 化 is designed under the principle of absolute privacy. <strong>The App does not collect, store, or transmit any personal data to external servers.</strong></p>
-<p>All data generated during the use of the App (the reflections the user writes each night, the progress of the daily cycle, the chosen interface language, and notification preferences) is stored exclusively on the user's device using the phone's local storage system. This data never leaves the device, unless the user explicitly chooses to export or share it (for example, by generating a PDF of their reflections to save or send themselves).</p>
-<p>The App <strong>does not collect</strong>:</p>
+<p>Ali Abdellah Si Boukrin, developer of Akhara · 化 ("the App"), is committed to protecting the privacy of its users. This policy explains what data the App handles, where it is stored, and what rights you have over it.</p>
+
+<h3>2. What is stored on your device</h3>
+<p>Everything you write in the App (your reflections and unsaved drafts), your progress through the cycles, your chosen language, your notification times and a copy of your purchase status are stored only on your device. This data is never sent to any server, is not synced to the cloud, and the developer has no access to it.</p>
+
+<h3>3. Purchase data</h3>
+<p>This is the only information that leaves your device. To validate and restore the purchase of the work, the App uses RevenueCat, a third-party service acting as a data processor. RevenueCat receives:</p>
 <ul>
-<li>Name, email address, or any identifying data</li>
-<li>Geographic location</li>
-<li>Health or wellness data</li>
-<li>Usage history or behavioral analytics</li>
-<li>Device information</li>
-<li>Cookies or tracking identifiers</li>
+<li>an anonymous, random identifier generated by the App, not linked to your identity;</li>
+<li>your purchase history and the transaction receipts issued by Google Play or the App Store;</li>
+<li>basic technical data about the purchase, such as the platform, the App version and the store country.</li>
 </ul>
-<h3>3. Use of Information</h3>
-<p>Since the App does not collect personal data, there is no use of personal information by the developer.</p>
-<p>The data stored locally on the device includes: the reflections the user voluntarily writes each night, the progress state of their daily practice cycle, the chosen interface language, and configured notification times. All of this data remains on the device only, with no cloud sync or backup, and is never accessible to the developer.</p>
-<h3>4. Notifications</h3>
-<p>Akhara · 化 may send up to two daily notifications, only if the user voluntarily enables them and chooses their preferred times. These notifications are scheduled and processed <strong>locally on the device itself</strong>, without going through any external server or remote push notification service. The user can disable them at any time from the App's settings.</p>
-<h3>5. In-App Purchases</h3>
-<p>Akhara · 化 offers optional one-time purchases that unlock additional content cycles (Cycles II through V) or the complete collection. These are one-time payments, with no renewal or subscription, that permanently unlock the corresponding content on the device where the purchase was made (subject to each platform's purchase restoration mechanisms).</p>
-<p>Transactions are processed by Google Play Store or Apple App Store, depending on the platform. The developer does not have access to the user's payment data. To manage and validate these purchases, the App uses <strong>RevenueCat</strong>, a third-party service specialized in in-app purchase management. RevenueCat may process anonymous purchase identifiers and transaction receipts solely to verify and synchronize the user's purchase status; it does not receive or process the content of the user's reflections or any other personal data. For more information, please refer to RevenueCat's Privacy Policy: https://www.revenuecat.com/privacy/</p>
-<h3>6. Third-Party Services</h3>
-<p>The App uses <strong>Google Play Services</strong> (on Android) and Apple's own services (on iOS), which are part of the respective operating system. These may collect certain technical data according to their own policies.</p>
-<p>The App also uses <strong>RevenueCat</strong> for purchase management, as described in section 5.</p>
-<p>The App <strong>does not integrate</strong> any third-party analytics, advertising, or social media services.</p>
-<h3>7. User Rights</h3>
-<p>In accordance with the European Union's General Data Protection Regulation (GDPR) and other applicable regulations, users have the right to:</p>
+<p>RevenueCat never receives your reflections or any data that identifies you, such as your name or email. More information: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
+<h3>4. What the App does not collect</h3>
 <ul>
-<li><strong>Access:</strong> Know what data is stored about them. In the case of Akhara · 化, no personal data is accessible to the developer.</li>
-<li><strong>Erasure:</strong> Delete all App data by uninstalling it from the device. Uninstallation completely removes all local data, including saved reflections.</li>
-<li><strong>Portability:</strong> The user can export their own reflections as a PDF from within the App, at any time.</li>
-<li><strong>Objection:</strong> The user may stop using the App or disable notifications at any time.</li>
+<li>Name, email or contact details</li>
+<li>Location</li>
+<li>Health or mood data</li>
+<li>Usage or behavioral analytics</li>
+<li>Advertising identifiers</li>
+<li>Cookies or tracking tools</li>
 </ul>
-<p>For any privacy-related queries, please contact the developer at: <strong>tallerdesilencio@gmail.com</strong></p>
-<h3>8. Children's Privacy</h3>
-<p>The App is not directed at children under 13. We do not knowingly collect information from minors. If you are aware that a minor has used the App, please contact us at the address indicated.</p>
-<h3>9. Changes to this Policy</h3>
-<p>The developer reserves the right to update this Privacy Policy. Any changes will be communicated by updating the date at the beginning of this document. It is recommended to review this policy periodically.</p>
-<h3>10. Contact</h3>
-<p><strong>Ali Abdellah Si Boukrin</strong>
-tallerdesilencio@gmail.com</p>
-<hr />
-<h1>🇧🇷 PORTUGUÊS</h1>
+<p>The App does not sell data, does not share it for advertising, and does not track you across other apps or websites.</p>
+
+<h3>5. In-app purchases</h3>
+<p>The first thirteen days of the chosen tradition are free. After that, a single optional purchase unlocks the complete work, with no subscription or renewal. Transactions are processed by Google Play or Apple; the developer has no access to your payment details. The purchase can be restored on other devices with the same Google Play or Apple account.</p>
+
+<h3>6. Notifications</h3>
+<p>The App may send up to two notifications a day, only if you enable them and at the times you choose. They are scheduled on your own device, without going through any server. You can turn them off at any time in the App's Settings.</p>
+
+<h3>7. Third-party services</h3>
+<p>The App runs on the system services of Google (Android) or Apple (iOS), which may collect certain technical data under their own policies. Apart from RevenueCat, the App does not integrate any analytics, advertising, social media or tracking services.</p>
+
+<h3>8. Retention</h3>
+<p>The data on your device stays there until you delete it or uninstall the App. Purchase data is kept for as long as it is needed to verify and restore your purchase, or until you request its deletion.</p>
+
+<h3>9. Your rights</h3>
+<p>Under the GDPR, the LGPD, the CCPA and other applicable laws, you can:</p>
+<ul>
+<li>Delete the data on your device at any time from the App's Settings, or by uninstalling the App.</li>
+<li>Request access to your purchase data or its deletion by writing to tallerdesilencio@gmail.com.</li>
+<li>Lodge a complaint with the data protection authority in your country.</li>
+</ul>
+
+<h3>10. Children</h3>
+<p>The App is not directed at children under 13 and does not knowingly collect data from minors.</p>
+
+<h3>11. Security and international transfers</h3>
+<p>The data on your device is protected by the operating system's security mechanisms. Communications with RevenueCat are encrypted. RevenueCat may process purchase data outside your country, including in the United States, with the safeguards required by data protection law.</p>
+
+<h3>12. Changes to this policy</h3>
+<p>Any change will be published on this page with a new update date.</p>
+
+<h3>13. Contact</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+<!-- ============ PORTUGUÊS ============ -->
+<section id="pt" lang="pt-BR">
 <h2>Política de Privacidade do Akhara · 化</h2>
-<p><strong>Última atualização:</strong> Julho de 2026
-<strong>Desenvolvedor:</strong> Ali Abdellah Si Boukrin
-<strong>Contato:</strong> tallerdesilencio@gmail.com</p>
+<p class="meta">Última atualização: outubro de 2026 · Desenvolvedor: Ali Abdellah Si Boukrin · Contato: tallerdesilencio@gmail.com<br>Esta política se aplica ao Akhara · 化 no Google Play e na App Store da Apple.</p>
+
 <h3>1. Introdução</h3>
-<p>Ali Abdellah Si Boukrin, desenvolvedor do aplicativo Akhara · 化 (doravante, "o App"), se compromete a proteger a privacidade de seus usuários. Esta Política de Privacidade explica quais informações o App coleta, como são usadas e quais direitos os usuários têm sobre seus dados.</p>
-<h3>2. Dados Coletados</h3>
-<p>Akhara · 化 é projetado sob o princípio da privacidade absoluta. <strong>O App não coleta, armazena nem transmite nenhum dado pessoal para servidores externos.</strong></p>
-<p>Todos os dados gerados durante o uso do App (as reflexões que o usuário escreve a cada noite, o progresso do ciclo diário, o idioma escolhido e as preferências de notificação) são armazenados exclusivamente no dispositivo do usuário, por meio do sistema de armazenamento local do próprio aparelho. Esses dados nunca saem do dispositivo, a menos que o próprio usuário opte por exportá-los ou compartilhá-los explicitamente (por exemplo, gerando um PDF de suas reflexões para salvar ou enviar).</p>
-<p>O App <strong>não coleta</strong>:</p>
+<p>Ali Abdellah Si Boukrin, desenvolvedor do Akhara · 化 (doravante, "o App"), compromete-se a proteger a privacidade de seus usuários. Esta política explica quais dados o App utiliza, onde são guardados e quais direitos você tem sobre eles.</p>
+
+<h3>2. O que fica guardado no seu dispositivo</h3>
+<p>Tudo o que você escreve no App (suas reflexões e os rascunhos não salvos), seu progresso nos ciclos, o idioma escolhido, os horários das notificações e uma cópia do status da sua compra ficam guardados apenas no seu dispositivo. Esses dados nunca são enviados a nenhum servidor, não são sincronizados com a nuvem e o desenvolvedor não tem acesso a eles.</p>
+
+<h3>3. Dados de compra</h3>
+<p>É a única informação que sai do seu dispositivo. Para validar e restaurar a compra da obra, o App utiliza o RevenueCat, um serviço de terceiros que atua como operador de dados. O RevenueCat recebe:</p>
 <ul>
-<li>Nome, e-mail ou qualquer dado de identificação</li>
-<li>Localização geográfica</li>
-<li>Dados de saúde ou bem-estar</li>
-<li>Histórico de uso ou análises comportamentais</li>
-<li>Informações do dispositivo</li>
-<li>Cookies ou identificadores de rastreamento</li>
+<li>um identificador anônimo e aleatório gerado pelo App, que não está vinculado à sua identidade;</li>
+<li>o histórico de compras e os recibos da transação emitidos pelo Google Play ou pela App Store;</li>
+<li>dados técnicos básicos da compra, como a plataforma, a versão do App e o país da loja.</li>
 </ul>
-<h3>3. Uso das Informações</h3>
-<p>Como o App não coleta dados pessoais, não há uso de informações pessoais por parte do desenvolvedor.</p>
-<p>Os dados armazenados localmente no dispositivo são: as reflexões que o usuário escreve voluntariamente a cada noite, o estado de progresso do seu ciclo de prática diária, o idioma da interface escolhido e os horários de notificação configurados. Todos esses dados permanecem apenas no dispositivo, sem sincronização ou backup na nuvem, e nunca são acessíveis ao desenvolvedor.</p>
-<h3>4. Notificações</h3>
-<p>Akhara · 化 pode enviar até duas notificações diárias, somente se o usuário as ativar voluntariamente e escolher os horários preferidos. Essas notificações são agendadas e processadas <strong>localmente no próprio dispositivo</strong>, sem passar por nenhum servidor externo ou serviço remoto de notificações push. O usuário pode desativá-las a qualquer momento nas configurações do App.</p>
-<h3>5. Compras no Aplicativo</h3>
-<p>Akhara · 化 oferece compras únicas opcionais que desbloqueiam ciclos adicionais de conteúdo (Ciclos II a V) ou o conjunto completo da obra. São pagamentos únicos, sem renovação ou assinatura, que desbloqueiam permanentemente o conteúdo correspondente no dispositivo onde a compra foi feita (sujeito aos mecanismos de restauração de compras de cada plataforma).</p>
-<p>As transações são processadas pela Google Play Store ou pela Apple App Store, conforme a plataforma. O desenvolvedor não tem acesso aos dados de pagamento do usuário. Para gerenciar e validar essas compras, o App utiliza o <strong>RevenueCat</strong>, um serviço de terceiros especializado em gerenciamento de compras no aplicativo. O RevenueCat pode processar identificadores anônimos de compra e recibos de transação com o único objetivo de verificar e sincronizar o status de compra do usuário; ele não recebe nem processa o conteúdo das reflexões do usuário nem qualquer outro dado pessoal. Para mais informações, consulte a Política de Privacidade do RevenueCat: https://www.revenuecat.com/privacy/</p>
-<h3>6. Serviços de Terceiros</h3>
-<p>O App utiliza o <strong>Google Play Services</strong> (no Android) e os serviços próprios da Apple (no iOS), que fazem parte do respectivo sistema operacional. Esses serviços podem coletar determinados dados técnicos de acordo com suas próprias políticas.</p>
-<p>O App também utiliza o <strong>RevenueCat</strong> para o gerenciamento de compras, conforme descrito na seção 5.</p>
-<p>O App <strong>não integra</strong> nenhum serviço de terceiros de análise, publicidade ou redes sociais.</p>
-<h3>7. Direitos do Usuário</h3>
-<p>Em conformidade com o Regulamento Geral de Proteção de Dados (RGPD) da União Europeia, a Lei Geral de Proteção de Dados (LGPD) do Brasil e demais normativas aplicáveis, os usuários têm direito a:</p>
+<p>O RevenueCat nunca recebe suas reflexões nem nenhum dado que identifique você, como seu nome ou e-mail. Mais informações: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
+<h3>4. O que o App não coleta</h3>
 <ul>
-<li><strong>Acesso:</strong> Saber quais dados são armazenados sobre eles. No caso do Akhara · 化, nenhum dado pessoal é acessível ao desenvolvedor.</li>
-<li><strong>Exclusão:</strong> Excluir todos os dados do App desinstalando-o do dispositivo. A desinstalação remove completamente todos os dados locais, incluindo as reflexões salvas.</li>
-<li><strong>Portabilidade:</strong> O usuário pode exportar suas próprias reflexões em formato PDF diretamente no App, a qualquer momento.</li>
-<li><strong>Oposição:</strong> O usuário pode parar de usar o App ou desativar as notificações a qualquer momento.</li>
+<li>Nome, e-mail ou dados de contato</li>
+<li>Localização</li>
+<li>Dados de saúde ou de estado emocional</li>
+<li>Análises de uso ou de comportamento</li>
+<li>Identificadores de publicidade</li>
+<li>Cookies ou ferramentas de rastreamento</li>
 </ul>
-<p>Para qualquer dúvida relacionada à privacidade, entre em contato com o desenvolvedor em: <strong>tallerdesilencio@gmail.com</strong></p>
-<h3>8. Privacidade de Menores</h3>
-<p>O App não é direcionado a menores de 13 anos. Não coletamos conscientemente informações de menores. Se você tiver conhecimento de que um menor utilizou o App, entre em contato conosco pelo endereço indicado.</p>
-<h3>9. Alterações nesta Política</h3>
-<p>O desenvolvedor reserva-se o direito de atualizar esta Política de Privacidade. Qualquer alteração será comunicada por meio da atualização da data indicada no início do documento. Recomenda-se revisar esta política periodicamente.</p>
-<h3>10. Contato</h3>
-<p><strong>Ali Abdellah Si Boukrin</strong>
-tallerdesilencio@gmail.com</p>
+<p>O App não vende dados, não os compartilha para fins publicitários e não rastreia você em outros apps ou sites.</p>
+
+<h3>5. Compras no App</h3>
+<p>Os primeiros treze dias da tradição escolhida são gratuitos. Depois, uma compra única e opcional desbloqueia a obra completa, sem assinatura nem renovação. As transações são processadas pelo Google Play ou pela Apple; o desenvolvedor não tem acesso aos seus dados de pagamento. A compra pode ser restaurada em outros dispositivos com a mesma conta do Google Play ou da Apple.</p>
+
+<h3>6. Notificações</h3>
+<p>O App pode enviar até duas notificações por dia, somente se você as ativar e nos horários que escolher. Elas são agendadas no seu próprio dispositivo, sem passar por nenhum servidor. Você pode desativá-las a qualquer momento nos Ajustes do App.</p>
+
+<h3>7. Serviços de terceiros</h3>
+<p>O App funciona sobre os serviços do sistema do Google (Android) ou da Apple (iOS), que podem coletar determinados dados técnicos de acordo com suas próprias políticas. Além do RevenueCat, o App não integra serviços de análise, publicidade, redes sociais ou rastreamento.</p>
+
+<h3>8. Retenção</h3>
+<p>Os dados do seu dispositivo permanecem nele até que você os apague ou desinstale o App. Os dados de compra são mantidos pelo tempo necessário para verificar e restaurar sua compra, ou até que você solicite sua exclusão.</p>
+
+<h3>9. Seus direitos</h3>
+<p>De acordo com o RGPD, a LGPD, a CCPA e demais normas aplicáveis, você pode:</p>
+<ul>
+<li>Apagar os dados do seu dispositivo a qualquer momento nos Ajustes do App, ou desinstalando o App.</li>
+<li>Solicitar acesso aos seus dados de compra ou sua exclusão escrevendo para tallerdesilencio@gmail.com.</li>
+<li>Apresentar uma reclamação à autoridade de proteção de dados do seu país.</li>
+</ul>
+
+<h3>10. Menores</h3>
+<p>O App não é direcionado a menores de 13 anos e não coleta conscientemente dados de menores.</p>
+
+<h3>11. Segurança e transferências internacionais</h3>
+<p>Os dados do seu dispositivo são protegidos pelos mecanismos de segurança do sistema operacional. As comunicações com o RevenueCat são criptografadas. O RevenueCat pode tratar os dados de compra fora do seu país, inclusive nos Estados Unidos, com as garantias exigidas pela legislação de proteção de dados.</p>
+
+<h3>12. Alterações nesta política</h3>
+<p>Qualquer alteração será publicada nesta página com uma nova data de atualização.</p>
+
+<h3>13. Contato</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+<!-- ============ FRANÇAIS ============ -->
+<section id="fr" lang="fr">
+<h2>Politique de confidentialité d'Akhara · 化</h2>
+<p class="meta">Dernière mise à jour : octobre 2026 · Développeur : Ali Abdellah Si Boukrin · Contact : tallerdesilencio@gmail.com<br>Cette politique s'applique à Akhara · 化 sur Google Play et sur l'App Store d'Apple.</p>
+
+<h3>1. Introduction</h3>
+<p>Ali Abdellah Si Boukrin, développeur d'Akhara · 化 (ci-après « l'Application »), s'engage à protéger la vie privée de ses utilisateurs. Cette politique explique quelles données l'Application traite, où elles sont conservées et quels droits vous avez sur elles.</p>
+
+<h3>2. Ce qui est conservé sur votre appareil</h3>
+<p>Tout ce que vous écrivez dans l'Application (vos réflexions et les brouillons non enregistrés), votre progression dans les cycles, la langue choisie, les heures des notifications et une copie de l'état de votre achat sont conservés uniquement sur votre appareil. Ces données ne sont jamais envoyées à un serveur, ne sont pas synchronisées dans le cloud et le développeur n'y a pas accès.</p>
+
+<h3>3. Données d'achat</h3>
+<p>C'est la seule information qui quitte votre appareil. Pour valider et restaurer l'achat de l'œuvre, l'Application utilise RevenueCat, un service tiers agissant en tant que sous-traitant. RevenueCat reçoit :</p>
+<ul>
+<li>un identifiant anonyme et aléatoire généré par l'Application, qui n'est pas lié à votre identité ;</li>
+<li>l'historique des achats et les reçus de transaction émis par Google Play ou l'App Store ;</li>
+<li>des données techniques de base sur l'achat, comme la plateforme, la version de l'Application et le pays de la boutique.</li>
+</ul>
+<p>RevenueCat ne reçoit jamais vos réflexions ni aucune donnée permettant de vous identifier, comme votre nom ou votre adresse e-mail. Plus d'informations : <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
+<h3>4. Ce que l'Application ne collecte pas</h3>
+<ul>
+<li>Nom, adresse e-mail ou coordonnées</li>
+<li>Localisation</li>
+<li>Données de santé ou d'humeur</li>
+<li>Analyses d'utilisation ou de comportement</li>
+<li>Identifiants publicitaires</li>
+<li>Cookies ou outils de suivi</li>
+</ul>
+<p>L'Application ne vend pas de données, ne les partage pas à des fins publicitaires et ne vous suit pas sur d'autres applications ou sites web.</p>
+
+<h3>5. Achats intégrés</h3>
+<p>Les treize premiers jours de la tradition choisie sont gratuits. Ensuite, un achat unique et facultatif débloque l'œuvre complète, sans abonnement ni renouvellement. Les transactions sont traitées par Google Play ou Apple ; le développeur n'a pas accès à vos données de paiement. L'achat peut être restauré sur d'autres appareils avec le même compte Google Play ou Apple.</p>
+
+<h3>6. Notifications</h3>
+<p>L'Application peut envoyer jusqu'à deux notifications par jour, uniquement si vous les activez et aux heures que vous choisissez. Elles sont programmées sur votre propre appareil, sans passer par aucun serveur. Vous pouvez les désactiver à tout moment dans les Réglages de l'Application.</p>
+
+<h3>7. Services tiers</h3>
+<p>L'Application fonctionne sur les services système de Google (Android) ou d'Apple (iOS), qui peuvent collecter certaines données techniques selon leurs propres politiques. En dehors de RevenueCat, l'Application n'intègre aucun service d'analyse, de publicité, de réseaux sociaux ou de suivi.</p>
+
+<h3>8. Conservation</h3>
+<p>Les données de votre appareil y restent jusqu'à ce que vous les effaciez ou désinstalliez l'Application. Les données d'achat sont conservées aussi longtemps que nécessaire pour vérifier et restaurer votre achat, ou jusqu'à ce que vous en demandiez la suppression.</p>
+
+<h3>9. Vos droits</h3>
+<p>Conformément au RGPD, à la LGPD, au CCPA et aux autres réglementations applicables, vous pouvez :</p>
+<ul>
+<li>Effacer les données de votre appareil à tout moment depuis les Réglages de l'Application, ou en désinstallant l'Application.</li>
+<li>Demander l'accès à vos données d'achat ou leur suppression en écrivant à tallerdesilencio@gmail.com.</li>
+<li>Introduire une réclamation auprès de l'autorité de protection des données de votre pays.</li>
+</ul>
+
+<h3>10. Mineurs</h3>
+<p>L'Application ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment de données concernant des mineurs.</p>
+
+<h3>11. Sécurité et transferts internationaux</h3>
+<p>Les données de votre appareil sont protégées par les mécanismes de sécurité du système d'exploitation. Les communications avec RevenueCat sont chiffrées. RevenueCat peut traiter les données d'achat en dehors de votre pays, y compris aux États-Unis, avec les garanties exigées par la réglementation sur la protection des données.</p>
+
+<h3>12. Modifications de cette politique</h3>
+<p>Toute modification sera publiée sur cette page avec une nouvelle date de mise à jour.</p>
+
+<h3>13. Contact</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+<!-- ============ DEUTSCH ============ -->
+<section id="de" lang="de">
+<h2>Datenschutzerklärung für Akhara · 化</h2>
+<p class="meta">Letzte Aktualisierung: Oktober 2026 · Entwickler: Ali Abdellah Si Boukrin · Kontakt: tallerdesilencio@gmail.com<br>Diese Erklärung gilt für Akhara · 化 bei Google Play und im App Store von Apple.</p>
+
+<h3>1. Einleitung</h3>
+<p>Ali Abdellah Si Boukrin, Entwickler von Akhara · 化 (nachfolgend „die App"), verpflichtet sich zum Schutz der Privatsphäre seiner Nutzer. Diese Erklärung beschreibt, welche Daten die App verarbeitet, wo sie gespeichert werden und welche Rechte du daran hast.</p>
+
+<h3>2. Was auf deinem Gerät gespeichert wird</h3>
+<p>Alles, was du in der App schreibst (deine Reflexionen und nicht gespeicherte Entwürfe), dein Fortschritt in den Zyklen, die gewählte Sprache, die Zeiten der Benachrichtigungen und eine Kopie deines Kaufstatus werden ausschließlich auf deinem Gerät gespeichert. Diese Daten werden nie an einen Server gesendet, nicht mit einer Cloud synchronisiert, und der Entwickler hat keinen Zugriff darauf.</p>
+
+<h3>3. Kaufdaten</h3>
+<p>Dies ist die einzige Information, die dein Gerät verlässt. Um den Kauf des Werks zu prüfen und wiederherzustellen, nutzt die App RevenueCat, einen Drittanbieter, der als Auftragsverarbeiter tätig ist. RevenueCat erhält:</p>
+<ul>
+<li>eine anonyme, zufällige Kennung, die von der App erzeugt wird und nicht mit deiner Identität verknüpft ist;</li>
+<li>den Kaufverlauf und die Transaktionsbelege von Google Play oder dem App Store;</li>
+<li>grundlegende technische Daten zum Kauf, etwa Plattform, App-Version und Store-Land.</li>
+</ul>
+<p>RevenueCat erhält niemals deine Reflexionen oder Daten, die dich identifizieren, wie deinen Namen oder deine E-Mail-Adresse. Weitere Informationen: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
+<h3>4. Was die App nicht erhebt</h3>
+<ul>
+<li>Name, E-Mail-Adresse oder Kontaktdaten</li>
+<li>Standort</li>
+<li>Gesundheits- oder Stimmungsdaten</li>
+<li>Nutzungs- oder Verhaltensanalysen</li>
+<li>Werbekennungen</li>
+<li>Cookies oder Tracking-Werkzeuge</li>
+</ul>
+<p>Die App verkauft keine Daten, gibt sie nicht zu Werbezwecken weiter und verfolgt dich nicht über andere Apps oder Websites.</p>
+
+<h3>5. In-App-Käufe</h3>
+<p>Die ersten dreizehn Tage der gewählten Überlieferung sind kostenlos. Danach schaltet ein einmaliger, freiwilliger Kauf das ganze Werk frei, ohne Abo und ohne Verlängerung. Die Transaktionen werden von Google Play oder Apple abgewickelt; der Entwickler hat keinen Zugriff auf deine Zahlungsdaten. Der Kauf kann auf anderen Geräten mit demselben Google-Play- oder Apple-Konto wiederhergestellt werden.</p>
+
+<h3>6. Benachrichtigungen</h3>
+<p>Die App kann bis zu zwei Benachrichtigungen pro Tag senden, nur wenn du sie aktivierst, und zu den Zeiten, die du wählst. Sie werden auf deinem eigenen Gerät geplant, ohne über einen Server zu laufen. Du kannst sie jederzeit in den Einstellungen der App ausschalten.</p>
+
+<h3>7. Dienste Dritter</h3>
+<p>Die App läuft auf den Systemdiensten von Google (Android) oder Apple (iOS), die nach ihren eigenen Richtlinien bestimmte technische Daten erheben können. Abgesehen von RevenueCat bindet die App keine Analyse-, Werbe-, Social-Media- oder Tracking-Dienste ein.</p>
+
+<h3>8. Speicherdauer</h3>
+<p>Die Daten auf deinem Gerät bleiben dort, bis du sie löschst oder die App deinstallierst. Kaufdaten werden so lange gespeichert, wie es zur Prüfung und Wiederherstellung deines Kaufs nötig ist, oder bis du ihre Löschung verlangst.</p>
+
+<h3>9. Deine Rechte</h3>
+<p>Nach der DSGVO, der LGPD, dem CCPA und weiteren anwendbaren Vorschriften kannst du:</p>
+<ul>
+<li>Die Daten auf deinem Gerät jederzeit in den Einstellungen der App löschen oder die App deinstallieren.</li>
+<li>Auskunft über deine Kaufdaten oder deren Löschung verlangen, per E-Mail an tallerdesilencio@gmail.com.</li>
+<li>Beschwerde bei der Datenschutzaufsichtsbehörde deines Landes einlegen.</li>
+</ul>
+
+<h3>10. Minderjährige</h3>
+<p>Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von Minderjährigen.</p>
+
+<h3>11. Sicherheit und internationale Übermittlungen</h3>
+<p>Die Daten auf deinem Gerät sind durch die Sicherheitsmechanismen des Betriebssystems geschützt. Die Kommunikation mit RevenueCat erfolgt verschlüsselt. RevenueCat kann Kaufdaten außerhalb deines Landes verarbeiten, auch in den Vereinigten Staaten, mit den Garantien, die das Datenschutzrecht verlangt.</p>
+
+<h3>12. Änderungen dieser Erklärung</h3>
+<p>Jede Änderung wird auf dieser Seite mit einem neuen Aktualisierungsdatum veröffentlicht.</p>
+
+<h3>13. Kontakt</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+<!-- ============ 日本語 ============ -->
+<section id="ja" lang="ja">
+<h2>Akhara · 化 プライバシーポリシー</h2>
+<p class="meta">最終更新日：2026年10月 · 開発者：Ali Abdellah Si Boukrin · 連絡先：tallerdesilencio@gmail.com<br>本ポリシーは、Google Play および Apple の App Store で提供される Akhara · 化 に適用されます。</p>
+
+<h3>1. はじめに</h3>
+<p>Akhara · 化（以下「本アプリ」）の開発者 Ali Abdellah Si Boukrin は、ユーザーのプライバシーの保護に努めます。本ポリシーでは、本アプリが扱うデータ、その保存場所、およびユーザーが持つ権利について説明します。</p>
+
+<h3>2. 端末内に保存されるもの</h3>
+<p>本アプリで書いたもの（振り返りの記録と未保存の下書き）、各巡りの進み具合、選んだ言語、通知の時刻、購入状況の控えは、すべてお使いの端末内にのみ保存されます。これらのデータがサーバーに送信されることはなく、クラウドと同期されることもなく、開発者がアクセスすることもありません。</p>
+
+<h3>3. 購入に関するデータ</h3>
+<p>端末の外に出る情報はこれだけです。作品の購入を確認・復元するため、本アプリはデータ処理の受託者として RevenueCat という第三者サービスを利用しています。RevenueCat が受け取るのは次の情報です。</p>
+<ul>
+<li>本アプリが生成する匿名のランダムな識別子（ユーザーの身元とは結びついていません）</li>
+<li>Google Play または App Store が発行する購入履歴と取引レシート</li>
+<li>プラットフォーム、アプリのバージョン、ストアの国など、購入に関する基本的な技術情報</li>
+</ul>
+<p>RevenueCat が振り返りの記録や、氏名・メールアドレスなどユーザーを特定する情報を受け取ることはありません。詳しくは <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a> をご覧ください。</p>
+
+<h3>4. 本アプリが収集しないもの</h3>
+<ul>
+<li>氏名、メールアドレス、連絡先</li>
+<li>位置情報</li>
+<li>健康や気分に関するデータ</li>
+<li>利用状況や行動の分析データ</li>
+<li>広告識別子</li>
+<li>Cookie やトラッキングツール</li>
+</ul>
+<p>本アプリはデータを販売せず、広告目的で共有せず、他のアプリやウェブサイトを横断してユーザーを追跡することもありません。</p>
+
+<h3>5. アプリ内購入</h3>
+<p>選んだ伝統の最初の十三日間は無料です。その後、任意の一度きりの購入で作品のすべてが開きます。サブスクリプションや自動更新はありません。取引は Google Play または Apple が処理し、開発者が支払い情報にアクセスすることはありません。購入は、同じ Google Play または Apple のアカウントを使えば他の端末でも復元できます。</p>
+
+<h3>6. 通知</h3>
+<p>本アプリは、ユーザーが有効にした場合に限り、選んだ時刻に一日最大二回の通知を送ります。通知はお使いの端末内で予約され、サーバーを経由しません。アプリの設定からいつでもオフにできます。</p>
+
+<h3>7. 第三者サービス</h3>
+<p>本アプリは Google（Android）または Apple（iOS）のシステムサービス上で動作しており、これらは各社のポリシーに従って一部の技術的データを収集する場合があります。RevenueCat 以外に、分析、広告、ソーシャルメディア、トラッキングのサービスは一切組み込んでいません。</p>
+
+<h3>8. 保存期間</h3>
+<p>端末内のデータは、ユーザーが削除するか本アプリをアンインストールするまで端末に残ります。購入に関するデータは、購入の確認と復元に必要な期間、またはユーザーが削除を求めるまで保管されます。</p>
+
+<h3>9. ユーザーの権利</h3>
+<p>GDPR、LGPD、CCPA その他の適用される法令に基づき、ユーザーは次のことができます。</p>
+<ul>
+<li>アプリの設定から、またはアプリをアンインストールすることで、端末内のデータをいつでも削除する。</li>
+<li>tallerdesilencio@gmail.com に連絡し、購入に関するデータの開示または削除を求める。</li>
+<li>お住まいの国のデータ保護機関に苦情を申し立てる。</li>
+</ul>
+
+<h3>10. 未成年者</h3>
+<p>本アプリは13歳未満の子どもを対象としておらず、未成年者のデータを意図的に収集することはありません。</p>
+
+<h3>11. セキュリティと国際的な移転</h3>
+<p>端末内のデータは、オペレーティングシステムのセキュリティ機能によって保護されています。RevenueCat との通信は暗号化されています。RevenueCat は、データ保護法が求める保護措置のもとで、購入に関するデータを米国を含むユーザーの国外で処理する場合があります。</p>
+
+<h3>12. 本ポリシーの変更</h3>
+<p>変更がある場合は、新しい更新日とともにこのページに掲載します。</p>
+
+<h3>13. 連絡先</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+<!-- ============ 繁體中文 ============ -->
+<section id="zh" lang="zh-Hant">
+<h2>Akhara · 化 隱私權政策</h2>
+<p class="meta">最後更新：2026年10月 · 開發者：Ali Abdellah Si Boukrin · 聯絡方式：tallerdesilencio@gmail.com<br>本政策適用於 Google Play 及 Apple App Store 上的 Akhara · 化。</p>
+
+<h3>1. 簡介</h3>
+<p>Akhara · 化（以下簡稱「本應用程式」）的開發者 Ali Abdellah Si Boukrin 致力於保護使用者的隱私。本政策說明本應用程式處理哪些資料、資料存放在哪裡，以及你對這些資料享有的權利。</p>
+
+<h3>2. 存放在你裝置上的資料</h3>
+<p>你在本應用程式中寫下的一切（你的反思與尚未儲存的草稿）、你在各個循環中的進度、所選的語言、通知時間，以及你的購買狀態副本，都只存放在你的裝置上。這些資料絕不會傳送到任何伺服器，不會同步到雲端，開發者也無法存取。</p>
+
+<h3>3. 購買資料</h3>
+<p>這是唯一會離開你裝置的資訊。為了驗證與恢復作品的購買，本應用程式使用 RevenueCat，一項以資料受託處理者身分運作的第三方服務。RevenueCat 會收到：</p>
+<ul>
+<li>由本應用程式產生的匿名隨機識別碼，與你的身分無關；</li>
+<li>由 Google Play 或 App Store 發出的購買紀錄與交易收據；</li>
+<li>與購買相關的基本技術資料，例如平台、應用程式版本與商店所在國家。</li>
+</ul>
+<p>RevenueCat 絕不會收到你的反思內容，也不會收到任何可識別你身分的資料，例如姓名或電子郵件。更多資訊：<a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
+<h3>4. 本應用程式不收集的資料</h3>
+<ul>
+<li>姓名、電子郵件或聯絡資料</li>
+<li>位置</li>
+<li>健康或情緒資料</li>
+<li>使用或行為分析</li>
+<li>廣告識別碼</li>
+<li>Cookie 或追蹤工具</li>
+</ul>
+<p>本應用程式不出售資料，不將資料用於廣告分享，也不會在其他應用程式或網站上追蹤你。</p>
+
+<h3>5. 應用程式內購買</h3>
+<p>所選傳統的前十三天免費。之後，一次性的選擇性購買即可開啟整部作品，沒有訂閱，也沒有自動續訂。交易由 Google Play 或 Apple 處理，開發者無法存取你的付款資料。只要使用相同的 Google Play 或 Apple 帳號，即可在其他裝置上恢復購買。</p>
+
+<h3>6. 通知</h3>
+<p>只有在你啟用時，本應用程式才會在你選定的時間，每天最多傳送兩則通知。通知在你自己的裝置上排程，不經過任何伺服器。你可以隨時在應用程式的設定中關閉。</p>
+
+<h3>7. 第三方服務</h3>
+<p>本應用程式運行於 Google（Android）或 Apple（iOS）的系統服務之上，這些服務可能依其自身政策收集某些技術資料。除了 RevenueCat 之外，本應用程式不整合任何分析、廣告、社群媒體或追蹤服務。</p>
+
+<h3>8. 資料保存</h3>
+<p>你裝置上的資料會一直保留，直到你將其刪除或解除安裝本應用程式。購買資料會保存至驗證與恢復購買所需的期間，或直到你要求刪除為止。</p>
+
+<h3>9. 你的權利</h3>
+<p>依據 GDPR、LGPD、CCPA 及其他適用法規，你可以：</p>
+<ul>
+<li>隨時在應用程式的設定中，或透過解除安裝本應用程式，刪除你裝置上的資料。</li>
+<li>寫信至 tallerdesilencio@gmail.com，要求存取或刪除你的購買資料。</li>
+<li>向你所在國家的資料保護主管機關提出申訴。</li>
+</ul>
+
+<h3>10. 未成年人</h3>
+<p>本應用程式不針對13歲以下兒童，也不會刻意收集未成年人的資料。</p>
+
+<h3>11. 安全與跨境傳輸</h3>
+<p>你裝置上的資料受作業系統的安全機制保護。與 RevenueCat 之間的通訊皆經過加密。RevenueCat 可能在資料保護法規要求的保障措施下，於你所在國家以外（包括美國）處理購買資料。</p>
+
+<h3>12. 本政策的變更</h3>
+<p>任何變更都將連同新的更新日期公布於本頁面。</p>
+
+<h3>13. 聯絡方式</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+<!-- ============ 한국어 ============ -->
+<section id="ko" lang="ko">
+<h2>Akhara · 化 개인정보 처리방침</h2>
+<p class="meta">최종 업데이트: 2026년 10월 · 개발자: Ali Abdellah Si Boukrin · 연락처: tallerdesilencio@gmail.com<br>본 방침은 Google Play 및 Apple App Store에서 제공되는 Akhara · 化에 적용됩니다.</p>
+
+<h3>1. 소개</h3>
+<p>Akhara · 化(이하 "앱")의 개발자 Ali Abdellah Si Boukrin은 사용자의 개인정보를 보호하기 위해 노력합니다. 본 방침은 앱이 다루는 데이터, 그 데이터가 저장되는 곳, 그리고 사용자가 가진 권리를 설명합니다.</p>
+
+<h3>2. 기기에 저장되는 것</h3>
+<p>앱에서 작성한 모든 내용(성찰 기록과 저장하지 않은 초안), 순환별 진행 상황, 선택한 언어, 알림 시간, 구매 상태의 사본은 모두 사용자의 기기에만 저장됩니다. 이 데이터는 어떤 서버로도 전송되지 않고, 클라우드와 동기화되지 않으며, 개발자도 접근할 수 없습니다.</p>
+
+<h3>3. 구매 데이터</h3>
+<p>기기 밖으로 나가는 정보는 이것뿐입니다. 작품 구매를 확인하고 복원하기 위해, 앱은 데이터 처리 수탁자로서 RevenueCat이라는 제3자 서비스를 사용합니다. RevenueCat이 받는 정보는 다음과 같습니다.</p>
+<ul>
+<li>앱이 생성하는 익명의 무작위 식별자(사용자의 신원과 연결되지 않음)</li>
+<li>Google Play 또는 App Store가 발행한 구매 내역과 거래 영수증</li>
+<li>플랫폼, 앱 버전, 스토어 국가 등 구매에 관한 기본 기술 정보</li>
+</ul>
+<p>RevenueCat은 사용자의 성찰 기록이나, 이름·이메일처럼 사용자를 식별할 수 있는 정보를 절대 받지 않습니다. 자세한 내용: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
+<h3>4. 앱이 수집하지 않는 것</h3>
+<ul>
+<li>이름, 이메일 또는 연락처 정보</li>
+<li>위치</li>
+<li>건강 또는 기분에 관한 데이터</li>
+<li>사용 또는 행동 분석</li>
+<li>광고 식별자</li>
+<li>쿠키 또는 추적 도구</li>
+</ul>
+<p>앱은 데이터를 판매하지 않고, 광고 목적으로 공유하지 않으며, 다른 앱이나 웹사이트에서 사용자를 추적하지 않습니다.</p>
+
+<h3>5. 앱 내 구매</h3>
+<p>선택한 전통의 처음 13일은 무료입니다. 그 후에는 선택 사항인 한 번의 구매로 작품 전체가 열립니다. 구독이나 자동 갱신은 없습니다. 거래는 Google Play 또는 Apple이 처리하며, 개발자는 결제 정보에 접근할 수 없습니다. 같은 Google Play 또는 Apple 계정을 사용하면 다른 기기에서도 구매를 복원할 수 있습니다.</p>
+
+<h3>6. 알림</h3>
+<p>앱은 사용자가 알림을 켠 경우에만, 사용자가 정한 시간에 하루 최대 두 번 알림을 보냅니다. 알림은 사용자의 기기에서 예약되며 어떤 서버도 거치지 않습니다. 앱의 설정에서 언제든지 끌 수 있습니다.</p>
+
+<h3>7. 제3자 서비스</h3>
+<p>앱은 Google(Android) 또는 Apple(iOS)의 시스템 서비스 위에서 작동하며, 이들 서비스는 각자의 정책에 따라 일부 기술 데이터를 수집할 수 있습니다. RevenueCat 외에는 분석, 광고, 소셜 미디어, 추적 서비스를 일절 포함하지 않습니다.</p>
+
+<h3>8. 보관 기간</h3>
+<p>기기의 데이터는 사용자가 삭제하거나 앱을 제거할 때까지 기기에 남아 있습니다. 구매 데이터는 구매 확인과 복원에 필요한 기간 동안, 또는 사용자가 삭제를 요청할 때까지 보관됩니다.</p>
+
+<h3>9. 사용자의 권리</h3>
+<p>GDPR, LGPD, CCPA 및 기타 적용 법령에 따라 사용자는 다음을 할 수 있습니다.</p>
+<ul>
+<li>앱의 설정에서, 또는 앱을 제거하여 언제든지 기기의 데이터를 삭제할 수 있습니다.</li>
+<li>tallerdesilencio@gmail.com으로 연락하여 구매 데이터의 열람 또는 삭제를 요청할 수 있습니다.</li>
+<li>거주 국가의 개인정보 보호 기관에 이의를 제기할 수 있습니다.</li>
+</ul>
+
+<h3>10. 미성년자</h3>
+<p>앱은 13세 미만 어린이를 대상으로 하지 않으며, 미성년자의 데이터를 의도적으로 수집하지 않습니다.</p>
+
+<h3>11. 보안 및 국외 이전</h3>
+<p>기기의 데이터는 운영 체제의 보안 기능으로 보호됩니다. RevenueCat과의 통신은 암호화됩니다. RevenueCat은 개인정보 보호 법령이 요구하는 보호 조치 아래에서, 미국을 포함한 사용자 국가 밖에서 구매 데이터를 처리할 수 있습니다.</p>
+
+<h3>12. 방침의 변경</h3>
+<p>변경 사항은 새로운 업데이트 날짜와 함께 이 페이지에 게시됩니다.</p>
+
+<h3>13. 연락처</h3>
+<p>Ali Abdellah Si Boukrin · tallerdesilencio@gmail.com</p>
+</section>
+
+</main>
 </body>
 </html>
